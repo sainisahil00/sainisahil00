@@ -1,293 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B5F,100:38BDF8&height=230&section=header&text=Sahil%20Saini&fontSize=58&fontColor=FFFFFF&fontAlignY=35&desc=Cloud%20Computing%20Learner%20%7C%20BCA%20Student&descAlignY=56&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7be5&height=200&section=header&text=Sahil%20Saini&fontSize=52&fontColor=ffffff" width="100%" alt="Sahil Saini" />
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C7BE5&center=true&vCenter=true&width=600&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+GitHub+Actions;Learning+Docker+and+Terraform" alt="Aspiring Cloud and DevOps Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+Cloud+Computing+%E2%98%81%EF%B8%8F;Exploring+AWS+%26+Azure;Learning+Linux+%26+Networking;Building+Practical+Cloud+Skills;One+Step+Closer+to+Becoming+a+Cloud+Engineer+%F0%9F%9A%80"/>
-
-<br><br>
-
-<a href="mailto:sahilsaini0814@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=38BDF8&style=for-the-badge"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/sahil-saini-939026420)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilsaini0814@gmail.com)
 
 </div>
 
----
+## 🚀 About me
 
-# ☁️ About Me
+Trainee at **Sensation Software Pvt Ltd**, based in Haryana, India. I have AWS training and hands-on project experience in deploying, securing and automating applications. I’m currently learning Docker, Terraform and CI/CD with GitHub Actions.
 
-<div align="center">
+## 🛠️ Tech stack
 
-<img src="https://skillicons.dev/icons?i=aws,azure,linux" width="180"/>
-
-</div>
-
-I'm **Sahil Saini**, a BCA student currently learning **Cloud Computing**.
-
-My current focus is understanding how cloud infrastructure works and developing strong fundamentals before moving into more advanced areas.
-
-### 🎓 My Journey
-
-- 🎓 BCA Student
-- ☁️ Currently learning **Cloud Computing**
-- 🌩️ Exploring **AWS**
-- 🔷 Exploring **Microsoft Azure**
-- 🐧 Learning **Linux**
-- 🌐 Learning **Computer Networking**
-- 💻 Practicing cloud-related commands and concepts
-- 🔐 Learning basic **Cloud Security**
-- 🖥️ Understanding **Virtualization**
-- 🚀 Building practical knowledge through projects and labs
-
----
-
-# 🧠 My Current Focus
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="180">
-
-### ☁️ Cloud
-
-AWS<br>
-Azure<br>
-Cloud Concepts
-
-</td>
-
-<td align="center" width="180">
-
-### 🐧 Linux
-
-Commands<br>
-File System<br>
-Processes<br>
-Permissions
-
-</td>
-
-<td align="center" width="180">
-
-### 🌐 Networking
-
-IP<br>
-DNS<br>
-Routing<br>
-NAT
-
-</td>
-
-<td align="center" width="180">
-
-### 🔐 Security
-
-IAM<br>
-Access Control<br>
-Security Groups<br>
-Cloud Security
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-# 🛠️ Cloud Computing Skills
-
-## ☁️ Cloud Platforms
-
-<p>
-<img src="https://img.shields.io/badge/AWS-Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft%20Azure-Learning-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,windows,nginx,githubactions,git,github&perline=8" alt="AWS, Linux, Ubuntu, Windows, Nginx, GitHub Actions, Git, GitHub" />
+<br/>
+<img src="https://skillicons.dev/icons?i=bash,py,flask,html,css,js,docker,terraform&perline=8" alt="Bash, Python, Flask, HTML, CSS, JavaScript, Docker, Terraform" />
 </p>
 
-### AWS Services I'm Exploring
+*Docker and Terraform: currently learning.*
 
-<p>
-<img src="https://img.shields.io/badge/EC2-Learning-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-Learning-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/IAM-Learning-DD344C?style=for-the-badge&logo=amazoniam&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lambda-Learning-FF9900?style=for-the-badge&logo=awslambda&logoColor=white"/>
-</p>
+### All skills
 
----
+- **Cloud (AWS):** EC2, S3, IAM, VPC, Lambda, API Gateway, Cognito, CloudWatch, RDS, Route 53, CloudFormation, ACM, AWS CLI
+- **DevOps & IaC:** GitHub Actions, Git, CloudFormation, Bash, Docker (learning), Terraform (learning)
+- **Servers & OS:** Linux (Ubuntu, Amazon Linux), Windows Server, Nginx, Apache, IIS
+- **Networking:** TCP/IP, DNS, DHCP, Subnetting, Security Groups, Load Balancing
+- **Programming & Web:** Python (Flask), Bash, YAML, JSON, REST APIs, HTML, CSS, JavaScript
 
-# 🐧 Linux
+## 📂 Projects
 
-<div align="center">
+| Project | What it does | Tech |
+|---|---|---|
+| **Kumo** | Cloud storage web app with IAM role access and automated deployment | Flask, EC2, S3, GitHub Actions |
+| **CloudVault** | Serverless file upload and download with sign-in | Lambda, API Gateway, Cognito, S3, CloudFormation |
+| **AWS Infrastructure Deployment** | AWS resources defined as code | CloudFormation, EC2, S3, RDS, IAM |
+| **CI/CD Pipelines** | Test, build and deploy workflows for Python and Node.js | GitHub Actions |
+| **Portfolio Website** | Responsive static site with auto-deployment | HTML, CSS, JavaScript, IIS |
 
-<img src="https://skillicons.dev/icons?i=linux,bash" width="150"/>
+Open to Junior Cloud Engineer, DevOps and Cloud Support roles.
 
-</div>
-
-### Learning
-
-- Linux basic commands
-- File and directory management
-- File permissions
-- Users and groups
-- Processes
-- Memory management
-- Disk management
-- System monitoring
-- SSH
-- Bash basics
-- Linux networking commands
-
----
-
-# 🌐 Networking Fundamentals
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/IP%20Addressing-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DNS-1E3A8A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DHCP-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NAT-0284C7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Routing-0891B2?style=for-the-badge"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Subnets-0369A1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VPC-0EA5E9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ports-164E63?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Security%20Groups-075985?style=for-the-badge"/>
-
-</div>
-
----
-
-# 🖥️ Virtualization & Cloud Concepts
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,aws,azure" />
-
-</div>
-
-I'm learning the fundamentals of:
-
-- 🖥️ Virtual Machines
-- ☁️ Cloud Computing Models
-- 📦 IaaS
-- 🛠️ PaaS
-- 🌐 SaaS
-- 🔒 Public Cloud
-- 🔐 Private Cloud
-- 🔄 Hybrid Cloud
-- 📈 Scalability
-- ⚡ Elasticity
-- 💾 Cloud Storage
-- 🌍 Availability & Regions
-
----
-
-# 🔐 Cloud Security
-
-Currently learning the fundamentals of:
-
-- IAM
-- Users & Roles
-- Permissions
-- Security Groups
-- Network Access
-- Authentication
-- Authorization
-- Least-privilege concepts
-- Basic cloud security practices
-
----
-
-# 🚀 My Cloud Projects
-
-### ☁️ AWS EC2 Practice
-
-<img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-Learning how to launch, configure and manage cloud-based virtual machines.
-
-🔗 [View Project](https://github.com/)
-
----
-
-### 📦 AWS S3 Practice
-
-<img src="https://img.shields.io/badge/AWS-S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-
-Learning cloud storage, buckets, objects and access permissions.
-
-🔗 [View Project](https://github.com/)
-
----
-
-### 🌐 AWS Networking Lab
-
-<img src="https://img.shields.io/badge/AWS-VPC-0EA5E9?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-Practicing VPCs, subnets, routing, security groups and basic cloud networking.
-
-🔗 [View Project](https://github.com/)
-
----
-
-### 🐧 Linux Cloud Practice
-
-<img src="https://img.shields.io/badge/Linux-Cloud%20Practice-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-Practicing Linux commands and administration concepts relevant to cloud environments.
-
-🔗 [View Project](https://github.com/)
-
----
-
-# 🗺️ My Cloud Computing Roadmap
-
-<div align="center">
-
-```text
-             🐧 Linux
-                │
-                ▼
-          🌐 Networking
-                │
-                ▼
-       ☁️ Cloud Fundamentals
-                │
-                ▼
-         ☁️ AWS Fundamentals
-                │
-                ▼
-       🖥️ Virtual Machines
-                │
-                ▼
-       💾 Cloud Storage
-                │
-                ▼
-       🔐 Cloud Security
-                │
-                ▼
-      🌐 Cloud Networking
-                │
-                ▼
-        🏗️ Cloud Projects
-                │
-                ▼
-        ☁️ Cloud Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7be5&height=100&section=footer" width="100%" alt="" />

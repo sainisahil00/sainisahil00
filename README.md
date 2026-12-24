@@ -1,46 +1,36 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7be5&height=200&section=header&text=Sahil%20Saini&fontSize=52&fontColor=ffffff" width="100%" alt="Sahil Saini" />
+<img src="header.svg" width="100%" alt="Sahil Saini, Aspiring Cloud and DevOps Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C7BE5&center=true&vCenter=true&width=600&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+GitHub+Actions;Learning+Docker+and+Terraform" alt="Aspiring Cloud and DevOps Engineer" />
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-070b16?style=for-the-badge&labelColor=070b16&color=22d3ee)](https://linkedin.com/in/sahil-saini-939026420)
+[![Email](https://img.shields.io/badge/EMAIL-a855f7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilsaini0814@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/sahil-saini-939026420)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilsaini0814@gmail.com)
+<img src="terminal.svg" width="100%" alt="Trainee at Sensation Software, AWS training at TechCADD, learning Docker, Terraform and CI/CD, seeking junior cloud, DevOps or support roles" />
+
+## ⚡ Tech Arsenal
+
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,windows,nginx,githubactions,git,github&theme=dark" alt="AWS, Linux, Ubuntu, Windows, Nginx, GitHub Actions, Git, GitHub" />
+
+<img src="https://skillicons.dev/icons?i=bash,py,flask,html,css,js,docker,terraform&theme=dark" alt="Bash, Python, Flask, HTML, CSS, JavaScript, Docker, Terraform" />
 
 </div>
 
-## 🚀 About me
+| Area | Tools |
+|---|---|
+| ☁️ **AWS** | EC2, S3, IAM, VPC, Lambda, API Gateway, Cognito, CloudWatch, RDS, Route 53, ACM, AWS CLI |
+| ⚙️ **DevOps & IaC** | GitHub Actions, Git, CloudFormation, Bash, Docker *(learning)*, Terraform *(learning)* |
+| 🖥️ **Servers** | Ubuntu, Amazon Linux, Windows Server, Nginx, Apache, IIS |
+| 🌐 **Networking** | TCP/IP, DNS, DHCP, Subnetting, Security Groups, Load Balancing |
+| 💻 **Code** | Python (Flask), Bash, YAML, JSON, REST APIs, HTML, CSS, JavaScript |
 
-Trainee at **Sensation Software Pvt Ltd**, based in Haryana, India. I have AWS training and hands-on project experience in deploying, securing and automating applications. I’m currently learning Docker, Terraform and CI/CD with GitHub Actions.
+<div align="center">
 
-## 🛠️ Tech stack
+<img src="pipeline.svg" width="100%" alt="CI/CD pipeline: code, build, test, deploy" />
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,windows,nginx,githubactions,git,github&perline=8" alt="AWS, Linux, Ubuntu, Windows, Nginx, GitHub Actions, Git, GitHub" />
-<br/>
-<img src="https://skillicons.dev/icons?i=bash,py,flask,html,css,js,docker,terraform&perline=8" alt="Bash, Python, Flask, HTML, CSS, JavaScript, Docker, Terraform" />
-</p>
+## 🚀 Featured Projects
 
-*Docker and Terraform: currently learning.*
+<img src="projects.svg" width="100%" alt="Kumo cloud storage app, CloudVault serverless storage, AWS infrastructure as code, portfolio website" />
 
-### All skills
+**Open to Junior Cloud Engineer, DevOps and Cloud Support roles**
 
-- **Cloud (AWS):** EC2, S3, IAM, VPC, Lambda, API Gateway, Cognito, CloudWatch, RDS, Route 53, CloudFormation, ACM, AWS CLI
-- **DevOps & IaC:** GitHub Actions, Git, CloudFormation, Bash, Docker (learning), Terraform (learning)
-- **Servers & OS:** Linux (Ubuntu, Amazon Linux), Windows Server, Nginx, Apache, IIS
-- **Networking:** TCP/IP, DNS, DHCP, Subnetting, Security Groups, Load Balancing
-- **Programming & Web:** Python (Flask), Bash, YAML, JSON, REST APIs, HTML, CSS, JavaScript
-
-## 📂 Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| **Kumo** | Cloud storage web app with IAM role access and automated deployment | Flask, EC2, S3, GitHub Actions |
-| **CloudVault** | Serverless file upload and download with sign-in | Lambda, API Gateway, Cognito, S3, CloudFormation |
-| **AWS Infrastructure Deployment** | AWS resources defined as code | CloudFormation, EC2, S3, RDS, IAM |
-| **CI/CD Pipelines** | Test, build and deploy workflows for Python and Node.js | GitHub Actions |
-| **Portfolio Website** | Responsive static site with auto-deployment | HTML, CSS, JavaScript, IIS |
-
-Open to Junior Cloud Engineer, DevOps and Cloud Support roles.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7be5&height=100&section=footer" width="100%" alt="" />
+</div>
